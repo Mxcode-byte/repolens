@@ -1,0 +1,1524 @@
+{
+  "summary": {
+    "files": 83,
+    "total_loc": 18392,
+    "avg_loc": 221.6,
+    "functions": 1462,
+    "classes": 160,
+    "high_complexity_files": 27,
+    "max_cc": 27,
+    "smells": {
+      "bare_except": 1,
+      "dynamic_exec": 2,
+      "todo_comment": 13
+    },
+    "thirdparty_libraries": [
+      "asgiref",
+      "blinker",
+      "click",
+      "cryptography",
+      "docutils",
+      "dotenv",
+      "itsdangerous",
+      "jinja2",
+      "markupsafe",
+      "namespace",
+      "pallets_sphinx_themes",
+      "pytest",
+      "typing_extensions",
+      "werkzeug"
+    ],
+    "thirdparty_file_coverage": 0.5663,
+    "top_complex": [
+      {
+        "path": "tests/test_basic.py",
+        "max_cc": 27,
+        "function": "test_response_types",
+        "loc": 1974
+      },
+      {
+        "path": "src/flask/sansio/blueprints.py",
+        "max_cc": 22,
+        "function": "register",
+        "loc": 692
+      },
+      {
+        "path": "tests/test_blueprints.py",
+        "max_cc": 19,
+        "function": "test_template_global",
+        "loc": 1115
+      },
+      {
+        "path": "tests/test_templating.py",
+        "max_cc": 17,
+        "function": "test_add_template_global",
+        "loc": 532
+      },
+      {
+        "path": "src/flask/app.py",
+        "max_cc": 16,
+        "function": "make_response",
+        "loc": 1686
+      }
+    ]
+  },
+  "units": [
+    {
+      "path": "docs/conf.py",
+      "loc": 101,
+      "blank": 17,
+      "functions": 2,
+      "classes": 0,
+      "max_cc": 5,
+      "avg_cc": 3.0,
+      "max_cc_function": "github_link",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "docutils",
+        "pallets_sphinx_themes"
+      ],
+      "smells": {
+        "todo_comment": 4
+      },
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/celery/make_celery.py",
+      "loc": 4,
+      "blank": 1,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/celery/src/task_app/__init__.py",
+      "loc": 39,
+      "blank": 8,
+      "functions": 4,
+      "classes": 1,
+      "max_cc": 2,
+      "avg_cc": 1.5,
+      "max_cc_function": "celery_init_app",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/celery/src/task_app/tasks.py",
+      "loc": 23,
+      "blank": 8,
+      "functions": 3,
+      "classes": 0,
+      "max_cc": 2,
+      "avg_cc": 1.33,
+      "max_cc_function": "process",
+      "stdlib_imports": [
+        "time"
+      ],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/celery/src/task_app/views.py",
+      "loc": 38,
+      "blank": 10,
+      "functions": 4,
+      "classes": 0,
+      "max_cc": 3,
+      "avg_cc": 1.5,
+      "max_cc_function": "result",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/javascript/js_example/__init__.py",
+      "loc": 5,
+      "blank": 2,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/javascript/js_example/views.py",
+      "loc": 18,
+      "blank": 5,
+      "functions": 2,
+      "classes": 0,
+      "max_cc": 1,
+      "avg_cc": 1.0,
+      "max_cc_function": "index",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/javascript/tests/conftest.py",
+      "loc": 15,
+      "blank": 5,
+      "functions": 2,
+      "classes": 0,
+      "max_cc": 1,
+      "avg_cc": 1.0,
+      "max_cc_function": "fixture_app",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/javascript/tests/test_js_example.py",
+      "loc": 27,
+      "blank": 5,
+      "functions": 3,
+      "classes": 0,
+      "max_cc": 3,
+      "avg_cc": 2.33,
+      "max_cc_function": "test_index",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/tutorial/flaskr/__init__.py",
+      "loc": 48,
+      "blank": 12,
+      "functions": 2,
+      "classes": 0,
+      "max_cc": 2,
+      "avg_cc": 1.5,
+      "max_cc_function": "create_app",
+      "stdlib_imports": [
+        "os"
+      ],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.3333
+    },
+    {
+      "path": "examples/tutorial/flaskr/auth.py",
+      "loc": 116,
+      "blank": 26,
+      "functions": 6,
+      "classes": 0,
+      "max_cc": 6,
+      "avg_cc": 3.0,
+      "max_cc_function": "register",
+      "stdlib_imports": [
+        "functools"
+      ],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.7143
+    },
+    {
+      "path": "examples/tutorial/flaskr/blog.py",
+      "loc": 125,
+      "blank": 25,
+      "functions": 5,
+      "classes": 0,
+      "max_cc": 4,
+      "avg_cc": 2.8,
+      "max_cc_function": "get_post",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.8333
+    },
+    {
+      "path": "examples/tutorial/flaskr/db.py",
+      "loc": 56,
+      "blank": 16,
+      "functions": 5,
+      "classes": 0,
+      "max_cc": 2,
+      "avg_cc": 1.6,
+      "max_cc_function": "get_db",
+      "stdlib_imports": [
+        "datetime"
+      ],
+      "thirdparty_imports": [
+        "click"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.8333
+    },
+    {
+      "path": "examples/tutorial/tests/conftest.py",
+      "loc": 62,
+      "blank": 18,
+      "functions": 7,
+      "classes": 1,
+      "max_cc": 2,
+      "avg_cc": 1.14,
+      "max_cc_function": "app",
+      "stdlib_imports": [
+        "os",
+        "tempfile"
+      ],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.3333
+    },
+    {
+      "path": "examples/tutorial/tests/test_auth.py",
+      "loc": 69,
+      "blank": 16,
+      "functions": 5,
+      "classes": 0,
+      "max_cc": 6,
+      "avg_cc": 3.6,
+      "max_cc_function": "test_login",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/tutorial/tests/test_blog.py",
+      "loc": 83,
+      "blank": 22,
+      "functions": 8,
+      "classes": 0,
+      "max_cc": 7,
+      "avg_cc": 3.75,
+      "max_cc_function": "test_index",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/tutorial/tests/test_db.py",
+      "loc": 29,
+      "blank": 10,
+      "functions": 3,
+      "classes": 1,
+      "max_cc": 5,
+      "avg_cc": 3.0,
+      "max_cc_function": "test_get_close_db",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "examples/tutorial/tests/test_factory.py",
+      "loc": 12,
+      "blank": 4,
+      "functions": 2,
+      "classes": 0,
+      "max_cc": 3,
+      "avg_cc": 2.5,
+      "max_cc_function": "test_config",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.3333
+    },
+    {
+      "path": "src/flask/__init__.py",
+      "loc": 39,
+      "blank": 0,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "src/flask/__main__.py",
+      "loc": 3,
+      "blank": 1,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "src/flask/app.py",
+      "loc": 1686,
+      "blank": 315,
+      "functions": 40,
+      "classes": 1,
+      "max_cc": 16,
+      "avg_cc": 4.42,
+      "max_cc_function": "make_response",
+      "stdlib_imports": [
+        "collections",
+        "datetime",
+        "functools",
+        "inspect",
+        "itertools",
+        "os",
+        "sys",
+        "types",
+        "urllib",
+        "warnings",
+        "weakref"
+      ],
+      "thirdparty_imports": [
+        "asgiref",
+        "click",
+        "werkzeug"
+      ],
+      "smells": {
+        "bare_except": 1
+      },
+      "docstring_ratio": 0.8095
+    },
+    {
+      "path": "src/flask/blueprints.py",
+      "loc": 128,
+      "blank": 26,
+      "functions": 4,
+      "classes": 1,
+      "max_cc": 3,
+      "avg_cc": 2.25,
+      "max_cc_function": "get_send_file_max_age",
+      "stdlib_imports": [
+        "datetime",
+        "os"
+      ],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.5
+    },
+    {
+      "path": "src/flask/cli.py",
+      "loc": 1126,
+      "blank": 228,
+      "functions": 36,
+      "classes": 6,
+      "max_cc": 13,
+      "avg_cc": 4.36,
+      "max_cc_function": "load_dotenv",
+      "stdlib_imports": [
+        "ast",
+        "code",
+        "collections",
+        "functools",
+        "importlib",
+        "inspect",
+        "operator",
+        "os",
+        "platform",
+        "re",
+        "readline",
+        "rlcompleter",
+        "ssl",
+        "sys",
+        "traceback",
+        "types"
+      ],
+      "thirdparty_imports": [
+        "click",
+        "cryptography",
+        "dotenv",
+        "werkzeug"
+      ],
+      "smells": {
+        "dynamic_exec": 1
+      },
+      "docstring_ratio": 0.4884
+    },
+    {
+      "path": "src/flask/config.py",
+      "loc": 367,
+      "blank": 81,
+      "functions": 14,
+      "classes": 2,
+      "max_cc": 7,
+      "avg_cc": 3.14,
+      "max_cc_function": "from_prefixed_env",
+      "stdlib_imports": [
+        "errno",
+        "os",
+        "types"
+      ],
+      "thirdparty_imports": [
+        "typing_extensions",
+        "werkzeug"
+      ],
+      "smells": {
+        "dynamic_exec": 1
+      },
+      "docstring_ratio": 0.5294
+    },
+    {
+      "path": "src/flask/ctx.py",
+      "loc": 540,
+      "blank": 136,
+      "functions": 28,
+      "classes": 2,
+      "max_cc": 11,
+      "avg_cc": 2.14,
+      "max_cc_function": "pop",
+      "stdlib_imports": [
+        "contextvars",
+        "functools",
+        "types",
+        "warnings"
+      ],
+      "thirdparty_imports": [
+        "typing_extensions",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.5806
+    },
+    {
+      "path": "src/flask/debughelpers.py",
+      "loc": 179,
+      "blank": 33,
+      "functions": 7,
+      "classes": 4,
+      "max_cc": 13,
+      "avg_cc": 4.57,
+      "max_cc_function": "explain_template_loading_attempts",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "jinja2",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.4167
+    },
+    {
+      "path": "src/flask/globals.py",
+      "loc": 77,
+      "blank": 19,
+      "functions": 2,
+      "classes": 6,
+      "max_cc": 2,
+      "avg_cc": 1.5,
+      "max_cc_function": "__getattr__",
+      "stdlib_imports": [
+        "contextvars",
+        "warnings"
+      ],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "src/flask/helpers.py",
+      "loc": 679,
+      "blank": 148,
+      "functions": 23,
+      "classes": 1,
+      "max_cc": 9,
+      "avg_cc": 2.26,
+      "max_cc_function": "get_root_path",
+      "stdlib_imports": [
+        "datetime",
+        "functools",
+        "importlib",
+        "os",
+        "sys",
+        "types"
+      ],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.6
+    },
+    {
+      "path": "src/flask/json/__init__.py",
+      "loc": 170,
+      "blank": 48,
+      "functions": 5,
+      "classes": 0,
+      "max_cc": 2,
+      "avg_cc": 1.8,
+      "max_cc_function": "dumps",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.8333
+    },
+    {
+      "path": "src/flask/json/provider.py",
+      "loc": 215,
+      "blank": 52,
+      "functions": 11,
+      "classes": 2,
+      "max_cc": 7,
+      "avg_cc": 2.27,
+      "max_cc_function": "_prepare_response_obj",
+      "stdlib_imports": [
+        "dataclasses",
+        "datetime",
+        "decimal",
+        "uuid",
+        "weakref"
+      ],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.7143
+    },
+    {
+      "path": "src/flask/json/tag.py",
+      "loc": 327,
+      "blank": 91,
+      "functions": 34,
+      "classes": 10,
+      "max_cc": 5,
+      "avg_cc": 1.38,
+      "max_cc_function": "register",
+      "stdlib_imports": [
+        "base64",
+        "datetime",
+        "uuid"
+      ],
+      "thirdparty_imports": [
+        "markupsafe",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.3333
+    },
+    {
+      "path": "src/flask/logging.py",
+      "loc": 79,
+      "blank": 24,
+      "functions": 3,
+      "classes": 0,
+      "max_cc": 4,
+      "avg_cc": 3.33,
+      "max_cc_function": "has_level_handler",
+      "stdlib_imports": [
+        "sys"
+      ],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.75
+    },
+    {
+      "path": "src/flask/sansio/app.py",
+      "loc": 1014,
+      "blank": 181,
+      "functions": 39,
+      "classes": 1,
+      "max_cc": 12,
+      "avg_cc": 2.21,
+      "max_cc_function": "add_url_rule",
+      "stdlib_imports": [
+        "collections",
+        "datetime",
+        "itertools",
+        "os",
+        "sys"
+      ],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.6098
+    },
+    {
+      "path": "src/flask/sansio/blueprints.py",
+      "loc": 692,
+      "blank": 120,
+      "functions": 40,
+      "classes": 2,
+      "max_cc": 22,
+      "avg_cc": 2.23,
+      "max_cc_function": "register",
+      "stdlib_imports": [
+        "collections",
+        "functools",
+        "os"
+      ],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.5116
+    },
+    {
+      "path": "src/flask/sansio/scaffold.py",
+      "loc": 800,
+      "blank": 153,
+      "functions": 36,
+      "classes": 1,
+      "max_cc": 9,
+      "avg_cc": 1.72,
+      "max_cc_function": "_find_package_path",
+      "stdlib_imports": [
+        "collections",
+        "functools",
+        "importlib",
+        "os",
+        "pathlib",
+        "sys"
+      ],
+      "thirdparty_imports": [
+        "click",
+        "jinja2",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.6842
+    },
+    {
+      "path": "src/flask/sessions.py",
+      "loc": 385,
+      "blank": 75,
+      "functions": 22,
+      "classes": 5,
+      "max_cc": 5,
+      "avg_cc": 1.59,
+      "max_cc_function": "save_session",
+      "stdlib_imports": [
+        "collections",
+        "datetime",
+        "hashlib"
+      ],
+      "thirdparty_imports": [
+        "itsdangerous",
+        "typing_extensions",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.7143
+    },
+    {
+      "path": "src/flask/signals.py",
+      "loc": 17,
+      "blank": 3,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "blinker"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "src/flask/templating.py",
+      "loc": 212,
+      "blank": 46,
+      "functions": 15,
+      "classes": 2,
+      "max_cc": 5,
+      "avg_cc": 2.07,
+      "max_cc_function": "_get_source_explained",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "jinja2"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.3889
+    },
+    {
+      "path": "src/flask/testing.py",
+      "loc": 298,
+      "blank": 61,
+      "functions": 12,
+      "classes": 3,
+      "max_cc": 13,
+      "avg_cc": 3.42,
+      "max_cc_function": "__init__",
+      "stdlib_imports": [
+        "contextlib",
+        "copy",
+        "importlib",
+        "types",
+        "urllib"
+      ],
+      "thirdparty_imports": [
+        "click",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.375
+    },
+    {
+      "path": "src/flask/typing.py",
+      "loc": 87,
+      "blank": 10,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [
+        "collections"
+      ],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "src/flask/views.py",
+      "loc": 191,
+      "blank": 45,
+      "functions": 6,
+      "classes": 2,
+      "max_cc": 7,
+      "avg_cc": 3.0,
+      "max_cc_function": "__init_subclass__",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.4444
+    },
+    {
+      "path": "src/flask/wrappers.py",
+      "loc": 255,
+      "blank": 62,
+      "functions": 12,
+      "classes": 2,
+      "max_cc": 5,
+      "avg_cc": 2.5,
+      "max_cc_function": "_load_form_data",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.6
+    },
+    {
+      "path": "tests/conftest.py",
+      "loc": 112,
+      "blank": 30,
+      "functions": 12,
+      "classes": 0,
+      "max_cc": 3,
+      "avg_cc": 1.5,
+      "max_cc_function": "leak_detector",
+      "stdlib_imports": [
+        "os",
+        "sys"
+      ],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.3077
+    },
+    {
+      "path": "tests/test_appctx.py",
+      "loc": 259,
+      "blank": 70,
+      "functions": 35,
+      "classes": 1,
+      "max_cc": 11,
+      "avg_cc": 2.69,
+      "max_cc_function": "test_app_ctx_globals_methods",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/blueprintapp/__init__.py",
+      "loc": 9,
+      "blank": 2,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/blueprintapp/apps/__init__.py",
+      "loc": 0,
+      "blank": 0,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/blueprintapp/apps/admin/__init__.py",
+      "loc": 20,
+      "blank": 5,
+      "functions": 2,
+      "classes": 0,
+      "max_cc": 1,
+      "avg_cc": 1.0,
+      "max_cc_function": "index",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/blueprintapp/apps/frontend/__init__.py",
+      "loc": 14,
+      "blank": 5,
+      "functions": 2,
+      "classes": 0,
+      "max_cc": 1,
+      "avg_cc": 1.0,
+      "max_cc_function": "index",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/cliapp/__init__.py",
+      "loc": 0,
+      "blank": 0,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/cliapp/app.py",
+      "loc": 3,
+      "blank": 1,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/cliapp/factory.py",
+      "loc": 13,
+      "blank": 6,
+      "functions": 3,
+      "classes": 0,
+      "max_cc": 1,
+      "avg_cc": 1.0,
+      "max_cc_function": "create_app",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/cliapp/importerrorapp.py",
+      "loc": 5,
+      "blank": 2,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/cliapp/inner1/__init__.py",
+      "loc": 3,
+      "blank": 1,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/cliapp/inner1/inner2/__init__.py",
+      "loc": 0,
+      "blank": 0,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/cliapp/inner1/inner2/flask.py",
+      "loc": 3,
+      "blank": 1,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/cliapp/multiapp.py",
+      "loc": 4,
+      "blank": 1,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/helloworld/hello.py",
+      "loc": 8,
+      "blank": 3,
+      "functions": 1,
+      "classes": 0,
+      "max_cc": 1,
+      "avg_cc": 1.0,
+      "max_cc_function": "hello",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/helloworld/wsgi.py",
+      "loc": 1,
+      "blank": 0,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_apps/subdomaintestmodule/__init__.py",
+      "loc": 3,
+      "blank": 1,
+      "functions": 0,
+      "classes": 0,
+      "max_cc": 0,
+      "avg_cc": 0.0,
+      "max_cc_function": "",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_async.py",
+      "loc": 145,
+      "blank": 41,
+      "functions": 19,
+      "classes": 4,
+      "max_cc": 5,
+      "avg_cc": 1.37,
+      "max_cc_function": "test_async_before_after_request",
+      "stdlib_imports": [
+        "asyncio"
+      ],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_basic.py",
+      "loc": 1974,
+      "blank": 487,
+      "functions": 249,
+      "classes": 7,
+      "max_cc": 27,
+      "avg_cc": 2.62,
+      "max_cc_function": "test_response_types",
+      "stdlib_imports": [
+        "contextlib",
+        "dataclasses",
+        "datetime",
+        "functools",
+        "gc",
+        "importlib",
+        "pathlib",
+        "platform",
+        "re",
+        "uuid",
+        "weakref"
+      ],
+      "thirdparty_imports": [
+        "markupsafe",
+        "pytest",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0156
+    },
+    {
+      "path": "tests/test_blueprints.py",
+      "loc": 1115,
+      "blank": 325,
+      "functions": 165,
+      "classes": 3,
+      "max_cc": 19,
+      "avg_cc": 2.03,
+      "max_cc_function": "test_template_global",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "jinja2",
+        "pytest",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_cli.py",
+      "loc": 703,
+      "blank": 167,
+      "functions": 68,
+      "classes": 14,
+      "max_cc": 12,
+      "avg_cc": 2.47,
+      "max_cc_function": "test_find_best_app",
+      "stdlib_imports": [
+        "functools",
+        "importlib",
+        "os",
+        "pathlib",
+        "platform",
+        "ssl",
+        "sys",
+        "types"
+      ],
+      "thirdparty_imports": [
+        "click",
+        "dotenv",
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0482
+    },
+    {
+      "path": "tests/test_config.py",
+      "loc": 250,
+      "blank": 57,
+      "functions": 18,
+      "classes": 4,
+      "max_cc": 13,
+      "avg_cc": 3.61,
+      "max_cc_function": "test_get_namespace",
+      "stdlib_imports": [
+        "os",
+        "tomllib"
+      ],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_converters.py",
+      "loc": 42,
+      "blank": 13,
+      "functions": 7,
+      "classes": 2,
+      "max_cc": 4,
+      "avg_cc": 2.14,
+      "max_cc_function": "test_custom_converters",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_helpers.py",
+      "loc": 377,
+      "blank": 104,
+      "functions": 51,
+      "classes": 13,
+      "max_cc": 16,
+      "avg_cc": 2.27,
+      "max_cc_function": "test_static_file",
+      "stdlib_imports": [
+        "io",
+        "os"
+      ],
+      "thirdparty_imports": [
+        "pytest",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0308
+    },
+    {
+      "path": "tests/test_instance_config.py",
+      "loc": 111,
+      "blank": 31,
+      "functions": 8,
+      "classes": 0,
+      "max_cc": 3,
+      "avg_cc": 2.0,
+      "max_cc_function": "test_explicit_instance_paths",
+      "stdlib_imports": [
+        "os"
+      ],
+      "thirdparty_imports": [
+        "namespace",
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_json.py",
+      "loc": 346,
+      "blank": 74,
+      "functions": 38,
+      "classes": 4,
+      "max_cc": 5,
+      "avg_cc": 1.89,
+      "max_cc_function": "test_json_customization",
+      "stdlib_imports": [
+        "codecs",
+        "datetime",
+        "decimal",
+        "io",
+        "uuid"
+      ],
+      "thirdparty_imports": [
+        "pytest",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.093
+    },
+    {
+      "path": "tests/test_json_tag.py",
+      "loc": 86,
+      "blank": 22,
+      "functions": 9,
+      "classes": 5,
+      "max_cc": 3,
+      "avg_cc": 1.67,
+      "max_cc_function": "test_duplicate_tag",
+      "stdlib_imports": [
+        "datetime",
+        "uuid"
+      ],
+      "thirdparty_imports": [
+        "markupsafe",
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_logging.py",
+      "loc": 98,
+      "blank": 29,
+      "functions": 9,
+      "classes": 0,
+      "max_cc": 5,
+      "avg_cc": 3.22,
+      "max_cc_function": "test_wsgi_errors_stream",
+      "stdlib_imports": [
+        "io",
+        "sys"
+      ],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_regression.py",
+      "loc": 30,
+      "blank": 8,
+      "functions": 4,
+      "classes": 1,
+      "max_cc": 6,
+      "avg_cc": 2.25,
+      "max_cc_function": "test_aborting",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_reqctx.py",
+      "loc": 249,
+      "blank": 59,
+      "functions": 27,
+      "classes": 5,
+      "max_cc": 9,
+      "avg_cc": 2.96,
+      "max_cc_function": "test_proper_test_request_context",
+      "stdlib_imports": [
+        "collections",
+        "concurrent",
+        "warnings"
+      ],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_request.py",
+      "loc": 70,
+      "blank": 17,
+      "functions": 6,
+      "classes": 0,
+      "max_cc": 15,
+      "avg_cc": 4.0,
+      "max_cc_function": "test_limit_config",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_session_interface.py",
+      "loc": 28,
+      "blank": 7,
+      "functions": 4,
+      "classes": 1,
+      "max_cc": 3,
+      "avg_cc": 1.75,
+      "max_cc_function": "test_open_session_with_endpoint",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.1667
+    },
+    {
+      "path": "tests/test_signals.py",
+      "loc": 181,
+      "blank": 42,
+      "functions": 25,
+      "classes": 0,
+      "max_cc": 5,
+      "avg_cc": 1.92,
+      "max_cc_function": "test_before_render_template",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_subclassing.py",
+      "loc": 21,
+      "blank": 6,
+      "functions": 3,
+      "classes": 1,
+      "max_cc": 4,
+      "avg_cc": 2.0,
+      "max_cc_function": "test_suppressed_exception_logging",
+      "stdlib_imports": [
+        "io"
+      ],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_templating.py",
+      "loc": 532,
+      "blank": 145,
+      "functions": 80,
+      "classes": 4,
+      "max_cc": 17,
+      "avg_cc": 2.35,
+      "max_cc_function": "test_add_template_global",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "jinja2",
+        "markupsafe",
+        "pytest",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/test_testing.py",
+      "loc": 398,
+      "blank": 112,
+      "functions": 49,
+      "classes": 3,
+      "max_cc": 10,
+      "avg_cc": 2.78,
+      "max_cc_function": "test_test_client_context_binding",
+      "stdlib_imports": [
+        "importlib"
+      ],
+      "thirdparty_imports": [
+        "click",
+        "pytest"
+      ],
+      "smells": {
+        "todo_comment": 9
+      },
+      "docstring_ratio": 0.0189
+    },
+    {
+      "path": "tests/test_user_error_handler.py",
+      "loc": 295,
+      "blank": 80,
+      "functions": 44,
+      "classes": 8,
+      "max_cc": 13,
+      "avg_cc": 2.45,
+      "max_cc_function": "test_error_handler_no_match",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "pytest",
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0755
+    },
+    {
+      "path": "tests/test_views.py",
+      "loc": 271,
+      "blank": 84,
+      "functions": 44,
+      "classes": 22,
+      "max_cc": 5,
+      "avg_cc": 1.66,
+      "max_cc_function": "common_test",
+      "stdlib_imports": [],
+      "thirdparty_imports": [
+        "pytest"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0448
+    },
+    {
+      "path": "tests/type_check/typing_app_decorators.py",
+      "loc": 32,
+      "blank": 14,
+      "functions": 6,
+      "classes": 0,
+      "max_cc": 1,
+      "avg_cc": 1.0,
+      "max_cc_function": "after_sync",
+      "stdlib_imports": [],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/type_check/typing_error_handler.py",
+      "loc": 33,
+      "blank": 12,
+      "functions": 4,
+      "classes": 0,
+      "max_cc": 1,
+      "avg_cc": 1.0,
+      "max_cc_function": "handle_400",
+      "stdlib_imports": [
+        "http"
+      ],
+      "thirdparty_imports": [
+        "werkzeug"
+      ],
+      "smells": {},
+      "docstring_ratio": 0.0
+    },
+    {
+      "path": "tests/type_check/typing_route.py",
+      "loc": 112,
+      "blank": 41,
+      "functions": 18,
+      "classes": 2,
+      "max_cc": 2,
+      "avg_cc": 1.11,
+      "max_cc_function": "hello_generator",
+      "stdlib_imports": [
+        "http"
+      ],
+      "thirdparty_imports": [],
+      "smells": {},
+      "docstring_ratio": 0.0
+    }
+  ]
+}
